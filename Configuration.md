@@ -21,7 +21,7 @@ akka.persistence {
 }
 ```
 ## Plugin
-Internally, the plugin uses a dedicated thread pool for writes. If you want to override it, you can use `hazelcast.write-dispatcher`.
+Internally, the plugin uses a dedicated thread pool for writes. If you want to override it, use `hazelcast.write-dispatcher`.
 
 By default, `persistAll` methods are not supported. You can override this behaviour by:
 * Enabling transactions by setting `hazelcast.transaction.enabled` to `true`. See more about [Hazelcast's transactions](http://docs.hazelcast.org/docs/3.7/manual/html-single/index.html#transactions).
