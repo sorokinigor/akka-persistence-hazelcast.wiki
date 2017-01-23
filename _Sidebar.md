@@ -1,4 +1,5 @@
 #Pages
+[[Home]]
 
 [[Prerequisites and dependencies]]
 
