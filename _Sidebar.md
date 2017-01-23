@@ -1,5 +1,3 @@
 #Pages
 
-[[Prerequisites]]
-
-[[Dependencies]]
+[[Prerequisites and dependencies]]
