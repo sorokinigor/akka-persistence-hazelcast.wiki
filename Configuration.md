@@ -1,4 +1,5 @@
 Please, read the [reference.conf](https://github.com/sorokinigor/akka-persistence-hazelcast/blob/master/src/main/resources/reference.conf) for a detailed description of the plugin properties. 
+See [unit tests](https://github.com/sorokinigor/akka-persistence-hazelcast/tree/master/src/test/resources) for example configurations.
 
 ## Hazelcast
 Hazelcast should be configured via it's [xml configuration](http://docs.hazelcast.org/docs/3.7/manual/html-single/index.html#configuring-declaratively). By default, `hazelcast.xml` is used. It can be overridden with `hazelcast.config-file`.
