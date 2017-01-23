@@ -7,7 +7,7 @@ The plugin is [tested](https://travis-ci.org/sorokinigor/akka-persistence-hazelc
 
 ## Dependencies
 The plugin works with Scala 2.11/2.12, Hazelcast 3.6/3.7 and Akka 2.4.0+, but does not define them as compile time 
-dependencies. So, please, make sure that you include all the relevant dependencies in your project.
+dependencies. Therefore, please, make sure that you include all the relevant dependencies in your project.
 
 All of the examples below are for Scala 2.12. You can easily change '2.12' to '2.11' in order to get the right artifacts.
 ###Gradle
