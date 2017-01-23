@@ -3,7 +3,7 @@ Please, read the [reference.conf](https://github.com/sorokinigor/akka-persistenc
 ## Hazelcast
 Hazelcast should be configured via it's [xml configuration](http://docs.hazelcast.org/docs/3.7/manual/html-single/index.html#configuring-declaratively). By default, `hazelcast.xml` is used. It can be overridden with `hazelcast.config-file`.
 
-It is highly recommended to manually configure the plugin's internal maps in the Hazelcast configuration.
+It is highly recommended to [manually configure](http://docs.hazelcast.org/docs/3.7/manual/html-single/index.html#map) the plugin's internal maps in the Hazelcast configuration.
 The default names are:
 ```
 hazelcast.journal.map-name=akka-persistence-journal
