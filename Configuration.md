@@ -26,4 +26,4 @@ Internally, the plugin uses a dedicated thread pool for writes. If you want to o
 
 By default, `persistAll` methods are not supported. You can override this behaviour by:
 * Enabling transactions by setting `hazelcast.transaction.enabled` to `true`. See more about [Hazelcast's transactions](http://docs.hazelcast.org/docs/3.7/manual/html-single/index.html#transactions).
-* Setting `hazelcast.journal.fail-on-non-atomic-persist-all` to `false`. Internally, it starts to use `putAll`, but it is not an atomic operation in Hazelcast, therefore, this is likely to lead to an inconsistent state. This approach is **not recommended**
+* Setting `hazelcast.journal.fail-on-non-atomic-persist-all` to `false`. Internally, it starts to use `putAll`, but it is not an atomic operation in Hazelcast, therefore, this is likely to lead to an inconsistent state. This approach is **not recommended**.
